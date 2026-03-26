@@ -1,0 +1,5 @@
+faturas.db
+main.exe
+build/
+*.spec
+desktop.ini
